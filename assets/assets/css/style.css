@@ -1,0 +1,79 @@
+/*================================================================================
+	Item Name: Vuexy - Vuejs, HTML & Laravel Admin Dashboard Template
+	Version: 2.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
+body,
+nav,
+div,
+table,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6
+{
+	font-family: "Quicksand" !important;
+}
+
+#signature {
+	/*width: 100%;*/
+	/*height: 300px;*/
+	border: 1px solid black;
+}
+
+.myicon svg {
+	width: 25%;
+	height: 25%
+}
+
+/* DASHBOARD GTK */
+.knowledge-base-bg {
+  background-size: cover;
+  background-color: rgba(115, 103, 240, 0.12) !important;
+}
+
+.knowledge-base-bg .kb-search-input .input-group:focus-within {
+  box-shadow: none;
+}
+
+.kb-search-content-info .kb-search-content .card-img-top {
+  background-color: rgba(115, 103, 240, 0.12) !important;
+}
+
+.kb-search-content-info .no-result.no-items {
+  display: none;
+}
+
+.kb-title {
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .knowledge-base-bg .kb-search-input .input-group {
+    width: 576px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 992px) {
+  .knowledge-base-bg .card-body {
+    padding: 4rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .knowledge-base-bg .card-body {
+    padding: 2rem;
+  }
+}
+/* DASHBOARD GTK */
